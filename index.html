@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oito dicas para se tornar um consumidor consciente - Serasa Limpa Nome</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(90deg, #e91e63 0%, #d81b60 100%);
+            color: white;
+            padding: 12px 0;
+            box-shadow: 0 2px 10px rgba(233, 30, 99, 0.2);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .breadcrumb a {
+            color: #e91e63;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .article-header {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .article-title {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .article-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .article-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 14px;
+            color: #666;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .debt-negotiation {
+            color: #e91e63;
+            font-weight: 600;
+        }
+
+        .reading-time {
+            color: #e91e63;
+        }
+
+        /* Social Share */
+        .social-share {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: transform 0.2s;
+        }
+
+        .social-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp { background-color: #25D366; }
+        .facebook { background-color: #4267B2; }
+        .linkedin { background-color: #0077B5; }
+        .twitter { background-color: #1DA1F2; }
+        .email { background-color: #666; }
+
+        /* Article Content */
+        .article-content {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 8px;
+            border-left: 4px solid #e91e63;
+        }
+
+        .tip-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .tip-section:last-child {
+            border-bottom: none;
+        }
+
+        .tip-title {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 600;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .tip-title::before {
+            content: "💡";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .tip-content {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .practical-tip {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border-left: 4px solid #2196f3;
+        }
+
+        .practical-tip strong {
+            color: #1976d2;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .tip-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .tip-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .tip-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4caf50;
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                padding: 0 15px;
+            }
+
+            .container {
+                padding: 0 15px;
+            }
+
+            .article-header,
+            .article-content {
+                padding: 20px;
+            }
+
+            .article-title {
+                font-size: 2rem;
+            }
+
+            .article-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .social-share {
+                justify-content: center;
+            }
+
+            .tip-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+        </div>
+    </header>
+
+
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Article Header -->
+        <div class="article-header">
+            <h1 class="article-title">Oito dicas para se tornar um consumidor consciente</h1>
+            <p class="article-subtitle">Confira dicas para praticar mudanças de comportamento e consumir de forma mais consciente na hora das compras.</p>
+            
+            <div class="article-meta">
+                <div class="meta-item">Atualizado em: 23 de fevereiro de 2024</div>
+                <div class="meta-item">🕒 Tempo de leitura: <span class="reading-time">10 minutos</span></div>
+                <div class="meta-item">Texto de: Time Serasa</div>
+                <div class="meta-item">
+                    <a href="https://www.serasa.com.br/limpa-nome-online/blog/8-dicas-para-se-tornar-um-consumidor-consciente/#toc-oito-dicas-para-se-tornar-um-consumidor-consciente-1" target="_blank" style="color: #e91e63; text-decoration: none;">Reportagem oficial: https://encurtador.com.br/KdGbn</a>
+                </div>
+            </div>
+
+            <div class="social-share">
+                <a href="#" class="social-btn whatsapp">📱</a>
+                <a href="#" class="social-btn facebook">📘</a>
+                <a href="#" class="social-btn linkedin">💼</a>
+                <a href="#" class="social-btn twitter">🐦</a>
+                <a href="#" class="social-btn email">✉️</a>
+            </div>
+        </div>
+
+        <!-- Article Content -->
+        <article class="article-content">
+            <div class="intro-text">
+                Pode parecer muita coisa à primeira vista, mas estas dicas não são difíceis de adotar. Depois de um tempo, elas se tornam um hábito automático na hora de fazer compras. Escolha pelo menos uma sugestão para colocar em prática e vá adotando outras pouco a pouco.
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">1. Recicle</h2>
+                <p class="tip-content">
+                    Essa é a regra básica para quem quer praticar consumo consciente. Se não for possível evitar a compra, certifique-se de que as embalagens de plástico, vidro, papel ou metal serão corretamente descartadas. Se na sua rua não há coleta de materiais recicláveis, procure o ponto mais próximo da sua casa.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    supermercados de grande porte costumam receber esses materiais para descarte adequado.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">2. Compre menos</h2>
+                <p class="tip-content">
+                    Evitar compras desnecessárias faz bem para a vida financeira e para o meio ambiente. Antes de adquirir um produto novo, esgote algumas possibilidades. Verifique se há algo em casa que pode substituí-lo, se algum familiar tem essa peça sobrando ou procure em lojas de produtos usados.
+                </p>
+                <p class="tip-content">
+                    Para evitar compras não programadas, aquelas feitas por impulso, estabeleça uma regra pessoal. Adote sempre um tempo de espera entre o desejo de comprar e a compra de fato, pode ser um dia ou até uma semana. Em boa parte das vezes, a vontade passa.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    adote o hábito de comprar roupas em brechó.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">3. Tenha atenção com sacolas e embalagens</h2>
+                <p class="tip-content">
+                    Diariamente geramos uma grande quantidade de lixo. Encaminhar para reciclagem é fundamental, mas melhor ainda é evitar descartar tanto plástico, que nem sempre é reciclado de fato.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dicas práticas:</strong>
+                    <ul class="tip-list">
+                        <li>Tenha sempre uma sacola de pano na bolsa ou no carro.</li>
+                        <li>Ao fazer a compra do mês no mercado, opte por transportar os produtos em caixas de papelão.</li>
+                        <li>Use sacos de tela ou de pano para fazer as compras de hortifrúti.</li>
+                        <li>Opte por produtos com refil ou com embalagens retornáveis.</li>
+                        <li>Considere o tipo de embalagem ao tomar decisões de compra. Entre um mesmo produto embalado em plástico e outro em papel, fique com a segunda opção.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">4. Pesquise sobre as empresas</h2>
+                <p class="tip-content">
+                    Conhecer a filosofia e os valores das marcas é uma das responsabilidades dos consumidores conscientes. Dê preferência a produtos feitos por empresas com políticas de uso de material reciclado, matérias-primas não poluentes e que incentivem a compra de refil, por exemplo.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    busque empresas que já receberam certificados de responsabilidade ambiental, como o Selo Empresa Amiga do Meio Ambiente e o Selo Verde Brasil.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">5. Descarte com consciência</h2>
+                <p class="tip-content">
+                    A responsabilidade de cada um vai além da reciclagem de embalagens. Da lâmpada queimada à peça antiga de roupa, precisamos dar o melhor destino a todos os produtos que não nos servem mais. Busque instituições que aceitem doações de artigos pessoais e empresas que fazem logística reversa, ou seja, recebem de volta resíduos, embalagens ou itens que já não funcionam.
+                </p>
+                <p class="tip-content">
+                    Dê uma atenção especial ao descarte de eletrônicos, que nunca devem ser misturados ao lixo comum – esses resíduos têm metais que podem poluir a água e o solo. Antes de trocar de celular ou de computador, vale sempre questionar se não é possível passar mais alguns anos com o mesmo aparelho.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    as lojas d'O Boticário têm postos de coleta de embalagens vazias, que são encaminhadas para a reciclagem. Eles recebem embalagens de produtos de qualquer marca, desde que sejam cosméticos.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">6. Pratique a economia energética</h2>
+                <p class="tip-content">
+                    Há várias maneiras de economizar os recursos energéticos, além de manter as luzes apagadas quando não estão sendo usadas. Em casa, troque lâmpadas fluorescentes e incandescentes pelas versões de LED. Evite adquirir itens que precisem de pilha – dê preferência aos que podem ser carregados na eletricidade.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    Ao comprar eletrodomésticos novos, sempre confira a tabela de eficiência energética e dê preferência aos mais eficientes.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">7. Não desperdice alimentos</h2>
+                <p class="tip-content">
+                    Essa é uma consciência social e ambiental também. De acordo com a Organização das Nações Unidas (ONU), o Brasil desperdiça cerca de 27 milhões de toneladas de alimentos por ano. Para evitar o desperdício, a principal dica é planejar as refeições com antecedência e evitar encher a geladeira nas semanas em que não terá tempo para cozinhar, por exemplo.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    Explore melhor os ingredientes. Vários legumes e verduras podem ser consumidos com cascas, talos e sementes.
+                </div>
+            </div>
+
+            <div class="tip-section">
+                <h2 class="tip-title">8. Apoie o comércio local</h2>
+                <p class="tip-content">
+                    Fortalecer o comércio local melhora a qualidade de vida da cidade. Essa prática incentiva a economia local e reduz a necessidade de transporte de produtos. Escolher itens fabricados localmente também é uma forma de reduzir o impacto ambiental da queima de combustíveis.
+                </p>
+                <div class="practical-tip">
+                    <strong>Dica prática:</strong>
+                    Antes de comprar um produto, lembre-se de conferir o local de fabricação. Assim é possível escolher o que foi produzido em locais mais próximos.
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
